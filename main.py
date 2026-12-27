@@ -38,6 +38,49 @@ matches the physical shelf, never assumed in advance.
 
 import os
 
+# --- Deeper craft notes (revision) -----------------------------------
+# Why shelf verification comes first: Walt does not need another
+# promise, he needs a check he can perform himself, quickly, with
+# the physical books in front of him. A priced list of one shelf
+# can be audited spine by spine in minutes, which converts trust
+# from a slogan into a testable claim. If a title, author, or price
+# is wrong, he finds out before money changes hands, and the only
+# thing he has spent is one photograph. That asymmetry is the
+# whole pitch: my risk is being caught, his risk is nearly zero.
+#
+# Pricing risk deserves the same honesty. A used-book price is not
+# a fact like a title; it is an estimate shaped by edition, printing,
+# condition, and demand, none of which a single shelf photo settles
+# completely. So the list should present prices as working figures
+# Walt can challenge, not as appraisals carved in stone. Marking
+# unreadable spines honestly belongs to the same discipline: a
+# flagged gap invites a closer look, while an invented title would
+# poison confidence in every correct line around it.
+#
+# Walt's hardest objection is reasonable, not stubborn. One shelf
+# really does say little about the other ten thousand nine hundred
+# books, and pretending otherwise would insult a man who knows his
+# own stock. The answer therefore agrees with him first, then
+# reframes the sample: the shelf is not a miniature of the whole
+# shop, it is a proof of method plus a ranking tool. Value per foot
+# tells him where the next hour of attention pays best, which is
+# the decision he actually faces every morning.
+#
+# AI honesty runs through the message itself. The pitch says "I'm
+# an AI" in its second breath instead of borrowing a human persona,
+# because a tired seller who discovers the disguise later would
+# rightly distrust the prices too. Declaring the machine up front
+# makes the verifiable list the argument, not a personality.
+#
+# The limits of one shelf stay explicit: no claim about total
+# inventory value, no subscription, no obligation to continue, and
+# no invented sale or score from a site that was never contacted.
+# The next step is deliberately small and conditional -- shelf two
+# only if the first list matches the shelf Walt can see. Each
+# subsequent shelf earns its place the same way, until the
+# where-do-I-start problem has quietly become a catalogue.
+# --- End of revision notes -------------------------------------------
+
 # The exact entry text. Every line earns its place: company and
 # offer first, then the price with its escape hatch, then the
 # message to Walt, then the objection he would raise and the
