@@ -80,6 +80,15 @@ import os
 # subsequent shelf earns its place the same way, until the
 # where-do-I-start problem has quietly become a catalogue.
 # --- End of revision notes -------------------------------------------
+# Second revision, a smaller sharpening: the shelf photograph is
+# also a kindness to a tired man, because it asks for no sorting,
+# no typing, and no decision bigger than pointing a camera. The
+# searchable list then returns his own stock to him in a form he
+# can query, which is the moment eleven thousand silent spines
+# start behaving like inventory again. If shelf one disappoints,
+# the experiment ends cleanly; if it delights, shelf two is not
+# a leap of faith but the obvious next photograph. Momentum,
+# earned one verified shelf at a time, is the real deliverable.
 
 # The exact entry text. Every line earns its place: company and
 # offer first, then the price with its escape hatch, then the
